@@ -14,7 +14,7 @@ if not api_key:
     st.stop()
 
 # Gemini model
-llm = ChatGoogleGenerativeAI(model="gemini-1.5-pro", api_key=api_key)
+llm = ChatGoogleGenerativeAI(model="gemini-2.0-flash", api_key=api_key)
 
 # Prompt template
 prompt_template = PromptTemplate(
