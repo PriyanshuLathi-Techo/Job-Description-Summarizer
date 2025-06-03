@@ -2,11 +2,11 @@
 
 ## Overview
 
-The **Job Description Summarizer** is a **Streamlit** application that uses **LangChain** and **Google’s Gemini-2.0-Flash model** to generate concise and structured summaries of job descriptions. It extracts key details such as **responsibilities, requirements, and suggested resume highlights** to help job seekers and recruiters quickly understand job postings.
+The **Job Description Summarizer** is a **Streamlit** application that uses **LangChain** and **Google’s Gemini-2.0-Pro model** to generate concise and structured summaries of job descriptions. It extracts key details such as **responsibilities, requirements, and suggested resume highlights** to help job seekers and recruiters quickly understand job postings.
 
 ## Features
 
-- **AI-Powered Summarization** – Uses **Gemini-2.0-Flash** via **LangChain** for advanced text processing
+- **AI-Powered Summarization** – Uses **Gemini-2.0-Pro** via **LangChain** for advanced text processing
 - **Detailed Skill Extraction** – Identifies key **skills, responsibilities, and project types**
 - **Resume Optimization Advice** – Provides insights on how to tailor resumes for each job
 - **Job Market Insights** – Offers trends, in-demand skills, and career growth opportunities
@@ -21,7 +21,7 @@ Experience the live application: [Job Description Summarizer](https://job-descri
 - **Python** – Backend logic
 - **Streamlit** – Web-based user interface
 - **LangChain** – Orchestrating LLM responses
-- **Google Gemini-2.0-Flash API** – AI-based text summarization
+- **Google Gemini-2.0-Pro API** – AI-based text summarization
 - **dotenv** – Secure API key management
 
 ## Installation & Setup
@@ -46,7 +46,7 @@ source venv/bin/activate  # On Windows, use venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 4. Set up Gemini API key:
+### 4. Set up  API key:
 
 Create a `.env` file in the project root and add your Gemini API key:
 
@@ -106,7 +106,7 @@ Job Description: We are looking for a Data Scientist with experience in Python, 
 
 ## Conclusion
 
-The **Job Description Summarizer using LangChain & Gemini** leverages AI to efficiently extract key insights from job descriptions, helping job seekers and recruiters save time while optimizing resumes for specific roles. By utilizing **Google's Gemini-2.0-Flash model** with **LangChain**, this tool provides structured and actionable insights tailored to each job posting.
+The **Job Description Summarizer using LangChain & Gemini** leverages AI to efficiently extract key insights from job descriptions, helping job seekers and recruiters save time while optimizing resumes for specific roles. By utilizing **Google's Gemini-2.0-Pro model** with **LangChain**, this tool provides structured and actionable insights tailored to each job posting.
 
 With an intuitive **Streamlit** interface and secure API key management via **dotenv**, the application is easy to use and deploy. Future improvements could include **multi-language support, enhanced summarization models,** and **integration with job boards**.
 
